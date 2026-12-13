@@ -1,0 +1,58 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.10/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Dunn, Raymond (2025) C. elegans whole-brain imaging datasets (NeuroPAL and
+  timeseries) (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001623/draft
+contributor:
+- affiliation: []
+  email: ray.l.dunn@gmail.com
+  includeInCitation: true
+  name: Dunn, Raymond
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2025-10-09T23:56:29.447827+00:00'
+description: Data accompanying publication 2025 Dunn et al curr biol
+ethicsApproval: []
+id: DANDI:001623/draft
+identifier: DANDI:001623
+keywords:
+- short-term memory
+- decision-making
+- whole-brain imaging
+- C. elegans
+- neural dynamics
+- optogenetics
+- cognition
+- closed loop
+- neural manifold
+- brain oscillations
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001623/versions/draft/assets/
+name: C. elegans whole-brain imaging datasets (NeuroPAL and timeseries)
+relatedResource:
+- identifier: Publication
+  name: Short-term memory by distributed neural network oscillators in a simple nervous
+    system
+  relation: dcite:IsPublishedIn
+  schemaKey: Resource
+  url: https://authors.elsevier.com/a/1lxK83QW8SA4eC
+- identifier: Accompanying code
+  name: Accompanying code
+  relation: dcite:IsPartOf
+  schemaKey: Resource
+  url: https://github.com/focolab/2025-dunn-et-al-curr-biol
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.10
+url: https://dandiarchive.org/dandiset/001623/draft
+version: draft
+wasGeneratedBy: []
